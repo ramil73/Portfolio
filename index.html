@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramil Guerrero Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Ramil Guerrero <span>Portfolio</span></a>
+
+      <nav id="desktopNav" class="desktop-nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" type="button" class="icon-btn" aria-label="Toggle dark mode">
+          <i data-lucide="moon" class="moon-icon" width="16" height="16"></i>
+          <i data-lucide="sun" class="sun-icon" width="16" height="16"></i>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="icon-btn mobile-only" aria-label="Open menu">
+          <i data-lucide="menu" width="18" height="18"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile-menu hidden">
+      <a href="#about">About &amp; Objective</a>
+      <a href="#education">Education &amp; Experience</a>
+      <a href="#skills">Technical Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. Hero / Homepage -->
+    <section id="home">
+      <div class="card hero-card">
+        <div class="avatar-column">
+          <div class="avatar-frame">
+            <div class="avatar-inner">
+              <img id="profileImg" src="images/profile-photo.jpg" alt="Ramil C. Guerrero" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-info">
+          <span class="status-badge">
+            <span class="status-dot"></span> Open to Junior Web Developer Roles
+          </span>
+          <h1>Ramil C. Guerrero</h1>
+          <p class="hero-role">Junior Web Developer | Front-End, Back-End &amp; Database Systems</p>
+          <p class="hero-summary">
+            BS Information Technology student at Panpacific University building responsive, user-centered web applications and reliable database-driven platforms.
+          </p>
+
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">
+              <i data-lucide="folder-git-2" width="16" height="16"></i> View Projects
+            </a>
+            <a href="https://github.com/ramil73" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i data-lucide="github" width="16" height="16"></i> github.com/ramil73
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i data-lucide="mail" width="16" height="16"></i> Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Personal Introduction & Career Objective -->
+    <section id="about">
+      <div class="section-heading">
+        <i data-lucide="user-check" width="20" height="20"></i>
+        <h2>Personal Introduction &amp; Career Objective</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <span class="eyebrow">About Me</span>
+          <p>
+            I am a detail-oriented Bachelor of Science in Information Technology (BSIT) student at Panpacific University in Urdaneta City, Pangasinan. I enjoy turning everyday community and operational challenges into accessible digital tools, combining UI/UX prototyping in Figma with structured relational databases in MySQL and Supabase.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="eyebrow">Career Objective</span>
+          <p>
+            Seeking an entry-level <strong>Web Developer</strong> role where I can apply my hands-on experience in HTML, CSS, JavaScript, basic PHP, MySQL, and Supabase—alongside modern AI-assisted development workflows—to prototype, debug, and deploy reliable web platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education & Work Experience -->
+    <section id="education">
+      <div class="section-heading">
+        <i data-lucide="graduation-cap" width="20" height="20"></i>
+        <h2>Education &amp; Work Experience</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-top-row">
+            <div>
+              <span class="eyebrow">Education</span>
+              <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+              <p class="muted-sub">Panpacific University • Urdaneta City, Pangasinan</p>
+            </div>
+            <span class="date-pill">Expected 2027</span>
+          </div>
+          <span class="eyebrow" style="margin-top: 1.25rem;">Relevant Coursework</span>
+          <div class="chip-group">
+            <span class="chip">Web Systems &amp; Technologies</span>
+            <span class="chip">Database Management Systems</span>
+            <span class="chip">Object-Oriented Programming</span>
+            <span class="chip">Human-Computer Interaction</span>
+            <span class="chip">Systems Integration &amp; Architecture</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top-row">
+            <div>
+              <span class="eyebrow">Work Experience</span>
+              <h3>Student Assistant / Library Inventory Intern</h3>
+              <p class="muted-sub">Panpacific University Library • Urdaneta City (300 Hours)</p>
+            </div>
+            <span class="date-pill">Dec 2025 – Feb 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Encoded, organized, and verified library book inventory records in Microsoft Excel and digital cataloging systems with high attention to data accuracy.</li>
+            <li>Maintained systematic physical and digital book classifications to support efficient retrieval and daily library operations.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Technical Skills -->
+    <section id="skills">
+      <div class="section-header-row">
+        <div class="section-heading">
+          <i data-lucide="code-2" width="20" height="20"></i>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div id="skillFilters" class="filter-tabs">
+          <button type="button" data-filter="all" class="skill-tab active">All</button>
+          <button type="button" data-filter="frontend" class="skill-tab">Front-End &amp; UI</button>
+          <button type="button" data-filter="backend" class="skill-tab">Back-End &amp; DB</button>
+          <button type="button" data-filter="tools" class="skill-tab">Tools &amp; Workflow</button>
+        </div>
+      </div>
+
+      <div id="skillsGrid" class="skills-grid"></div>
+    </section>
+
+    <!-- 5. Projects & Accomplishments -->
+    <section id="projects">
+      <div class="section-heading">
+        <i data-lucide="layers" width="20" height="20"></i>
+        <h2>Projects &amp; Accomplishments</h2>
+      </div>
+
+      <div class="card project-card">
+        <div class="project-meta">
+          <span class="solid-pill">Capstone Project • Ongoing</span>
+          <span class="helper-note">Role: Web Developer</span>
+        </div>
+
+        <h3>SK Connect: A Web-Based Information, Communication, and Management System for SK of Barangay San Felipe Sur</h3>
+        <p>
+          Developing a centralized web-based platform to streamline Sangguniang Kabataan (SK) youth profiling, public announcements, event coordination, and barangay community communication in Barangay San Felipe Sur.
+        </p>
+
+        <div class="chip-group">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">PHP</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">XAMPP</span>
+          <span class="chip">Figma</span>
+        </div>
+
+        <div class="btn-row" style="justify-content: flex-start;">
+          <button id="openProjectModalBtn" type="button" class="btn btn-primary">
+            <i data-lucide="info" width="16" height="16"></i> View Technical Highlights
+          </button>
+          <a href="https://github.com/ramil73" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i data-lucide="external-link" width="16" height="16"></i> GitHub Profile
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certificates & Trainings -->
+    <section id="certificates">
+      <div class="section-header-row">
+        <div class="section-heading">
+          <i data-lucide="award" width="20" height="20"></i>
+          <h2>Certificates &amp; Trainings</h2>
+        </div>
+        <p class="helper-note">Click any certificate to view it full size.</p>
+      </div>
+
+      <div id="certGrid" class="cert-grid"></div>
+    </section>
+
+    <!-- 7. Contact & Professional Links -->
+    <section id="contact">
+      <div class="section-heading">
+        <i data-lucide="send" width="20" height="20"></i>
+        <h2>Contact &amp; Professional Links</h2>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <p style="margin-top: 0;">
+            Interested in collaborating or discussing a Junior Web Developer opportunity? Reach out directly via email or connect on GitHub.
+          </p>
+
+          <div class="contact-item">
+            <div class="contact-left">
+              <i data-lucide="mail" width="16" height="16"></i>
+              <span>ramilguerrero06@gmail.com</span>
+            </div>
+            <button id="copyEmailBtn" type="button" class="text-link-btn">Copy</button>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-left">
+              <i data-lucide="map-pin" width="16" height="16"></i>
+              <span>Binalonan, Pangasinan, Philippines</span>
+            </div>
+          </div>
+
+          <a href="https://github.com/ramil73" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <div class="contact-left">
+              <i data-lucide="github" width="16" height="16"></i>
+              <span>github.com/ramil73</span>
+            </div>
+            <i data-lucide="external-link" width="16" height="16"></i>
+          </a>
+        </div>
+
+        <form id="contactForm" class="card contact-form">
+          <div>
+            <label for="senderName">Your Name</label>
+            <input id="senderName" type="text" required placeholder="e.g. Ms. Clarissa Mendoza" />
+          </div>
+          <div>
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" rows="3" required placeholder="Write a message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 Ramil C. Guerrero. Built with HTML, CSS &amp; JavaScript.
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>SK Connect — Technical Highlights</h3>
+        <button id="closeProjectModal" type="button" class="icon-btn" aria-label="Close modal">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <ul class="bullet-list">
+        <li><strong>UI/UX Prototyping:</strong> Designed responsive user interfaces and navigation flows in Figma prior to implementation.</li>
+        <li><strong>Database Architecture:</strong> Built relational MySQL schemas via phpMyAdmin and XAMPP to manage youth profiles, announcements, and events.</li>
+        <li><strong>Rapid Iteration:</strong> Applied AI-assisted coding workflows to accelerate feature prototyping, system troubleshooting, and debugging.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Certificate Preview Modal -->
+  <div id="certModal" class="modal-overlay hidden">
+    <div class="modal-box modal-wide">
+      <div class="modal-header">
+        <h3 id="certModalTitle">Certificate</h3>
+        <button id="closeCertModal" type="button" class="icon-btn" aria-label="Close certificate modal">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <p id="certModalMeta" class="helper-note"></p>
+      <div class="cert-preview-box">
+        <img id="certPreviewImg" src="images/html-essentials.jpg" alt="Certificate preview" />
+      </div>
+      <div class="modal-actions" style="justify-content: flex-end;">
+        <button id="doneCertModal" type="button" class="btn btn-outline" style="font-size: 0.78rem; padding: 0.5rem 0.9rem;">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+</body>
+</html>
