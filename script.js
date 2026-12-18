@@ -1,7 +1,3 @@
-/* ============================================================
-   Ramil Guerrero Portfolio — Interactive JavaScript
-   ============================================================ */
-
 const skillsData = [
   { name: 'HTML5', cat: 'frontend' },
   { name: 'CSS3', cat: 'frontend' },
@@ -23,35 +19,35 @@ const certsData = [
     title: 'English for IT: Needs and Responsibilities',
     issuer: 'Cisco Networking Academy • OpenEDG',
     date: 'Completed Jun 4, 2026',
-    img: 'images/english-for-it-needs.jpg'
+    img: 'english-for-it-needs.jpg'
   },
   {
     id: 1,
     title: 'HTML Essentials',
     issuer: 'Cisco Networking Academy • JS Institute',
     date: 'Completed May 6, 2026',
-    img: 'images/html-essentials.jpg'
+    img: 'html-essentials.jpg'
   },
   {
     id: 2,
     title: 'English for IT 1',
     issuer: 'Cisco Networking Academy • OpenEDG',
     date: 'Completed Dec 28, 2025',
-    img: 'images/english-for-it-1.jpg'
+    img: 'english-for-it-1.jpg'
   },
   {
     id: 3,
     title: 'Industrial Networking Essentials',
     issuer: 'Cisco Networking Academy',
     date: 'Completed Aug 10, 2025',
-    img: 'images/industrial-networking.jpg'
+    img: 'industrial-networking.jpg'
   },
   {
     id: 4,
     title: 'Networking Basics',
     issuer: 'Cisco Networking Academy',
     date: 'Completed Feb 11, 2025',
-    img: 'images/networking-basics.jpg'
+    img: 'networking-basics.jpg'
   }
 ];
 
